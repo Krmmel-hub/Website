@@ -1,0 +1,501 @@
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einladung zu meinem 14. Geburtstag!</title>
+    
+    <!-- Extrem robustes CSS-Fallback, falls Scripte verzögert laden -->
+    <style>
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            background-color: #0b0c10 !important;
+            color: #f1f5f9 !important;
+            margin: 0;
+            padding: 0;
+        }
+        .bg-custom-card {
+            background-color: #11131a !important;
+            border: 1px solid #1f242f !important;
+            border-radius: 1.25rem;
+        }
+        .glow-text {
+            background: linear-gradient(135deg, #f97316 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-pointer {
+            cursor: pointer !important;
+        }
+    </style>
+
+    <!-- Tailwind CSS für die hervorragende Optik -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0c10',
+                        cardBg: '#11131a',
+                        brandOrange: '#f97316',
+                        brandAmber: '#f59e0b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-orange-500 selection:text-white">
+
+    <!-- Header-Bereich -->
+    <header class="w-full max-w-5xl mx-auto px-6 py-4 flex justify-between items-center z-10">
+        <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-orange-500 animate-pulse"></span>
+            <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Einladung zur Party</span>
+        </div>
+        <button onclick="window.print()" class="px-4 py-2 bg-slate-800/80 hover:bg-orange-500 text-xs font-semibold rounded-full border border-slate-700/60 transition-all duration-300 flex items-center gap-2 text-white btn-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            Als PDF drucken / speichern
+        </button>
+    </header>
+
+    <!-- Haupt-Einladungskarte & Formular -->
+    <main class="flex-grow flex items-center justify-center px-4 py-4 md:py-8">
+        <div class="w-full max-w-4xl grid md:grid-cols-12 gap-6 items-start">
+            
+            <!-- Linke Seite: Die Einladungskarte -->
+            <div class="bg-custom-card md:col-span-7 p-6 md:p-8 shadow-xl relative overflow-hidden">
+                <!-- Edler Hintergrund-Lichteffekt -->
+                <div class="absolute -top-24 -left-24 w-48 h-48 bg-orange-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-bold tracking-wide mb-6">
+                    🔥 GRILLPARTY IM GARTEN
+                </div>
+
+                <div class="mb-6">
+                    <p class="text-xs tracking-widest text-slate-400 uppercase font-black mb-1">Dissen am Teutoburger Wald</p>
+                    <h1 class="text-3xl md:text-5xl font-black tracking-tight mb-2 leading-none">
+                        Ich werde <span class="text-orange-500">14</span>!<br>
+                        <span class="glow-text">Feiert mit mir!</span>
+                    </h1>
+                    <div class="h-1 w-16 bg-gradient-to-r from-orange-500 to-amber-500 rounded-full mt-3"></div>
+                </div>
+
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                    Hey Leute! Ich werde endlich 14 Jahre alt. Das möchte ich am liebsten bei einer entspannten Grillparty im Garten mit euch feiern! Für fette Beats, Fleisch, Veggie-Kram und eiskalte Getränke ist komplett gesorgt. Bringt einfach nur euch selbst und richtig gute Laune mit!
+                </p>
+
+                <!-- Event Details -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-b border-slate-800/80 py-5 mb-6">
+                    <!-- Wann -->
+                    <div class="flex gap-3 items-start">
+                        <div class="p-2.5 bg-slate-800/60 rounded-xl border border-slate-700/50 text-orange-400 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Wann?</h4>
+                            <p class="text-xs font-bold text-white">Samstag, 13. Juni 2026</p>
+                            <p class="text-[11px] text-slate-400">Ab 16:00 Uhr Open End</p>
+                        </div>
+                    </div>
+
+                    <!-- Wo -->
+                    <div class="flex gap-3 items-start">
+                        <div class="p-2.5 bg-slate-800/60 rounded-xl border border-slate-700/50 text-orange-400 shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Wo?</h4>
+                            <p class="text-xs font-bold text-white">In der Garte 1</p>
+                            <p class="text-[11px] text-slate-400">49201 Dissen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between text-[11px] text-slate-400">
+                    <span>🔥 Grill & Chillen</span>
+                    <span class="italic text-amber-500 font-semibold">Wir sehen uns!</span>
+                </div>
+            </div>
+
+            <!-- Rechte Seite: Countdown & Antwort-Formular -->
+            <div class="md:col-span-5 flex flex-col gap-6">
+                
+                <!-- Countdown Box -->
+                <div class="bg-custom-card p-5 relative overflow-hidden">
+                    <h3 class="text-xs uppercase tracking-widest text-slate-400 font-bold mb-3 flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse"></span> Countdown zur Party
+                    </h3>
+                    <div class="grid grid-cols-4 gap-2 text-center">
+                        <div class="countdown-box">
+                            <span id="days" class="block text-lg font-black text-orange-400">00</span>
+                            <span class="text-[9px] uppercase tracking-wider text-slate-400">Tage</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="hours" class="block text-lg font-black text-orange-400">00</span>
+                            <span class="text-[9px] uppercase tracking-wider text-slate-400">Std</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="minutes" class="block text-lg font-black text-orange-400">00</span>
+                            <span class="text-[9px] uppercase tracking-wider text-slate-400">Min</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span id="seconds" class="block text-lg font-black text-orange-400">00</span>
+                            <span class="text-[9px] uppercase tracking-wider text-slate-400">Sek</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Zusage Formular -->
+                <div class="bg-custom-card p-5 relative">
+                    <h3 class="text-xs uppercase tracking-widest text-slate-400 font-bold mb-3">
+                        ✍️ Trage dich ein (Live-Antwort)
+                    </h3>
+                    
+                    <form id="rsvpForm" class="space-y-4">
+                        <div>
+                            <label class="block text-[11px] text-slate-300 font-semibold mb-1">Dein Name</label>
+                            <input type="text" id="guestName" required placeholder="Wie heißt du?" 
+                                   class="w-full bg-slate-900/90 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-orange-500">
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] text-slate-300 font-semibold mb-1">Kommst du?</label>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" id="btnYes"
+                                        class="py-2 px-3 text-xs font-bold rounded-xl border border-slate-700 bg-slate-900 hover:bg-slate-800 text-slate-300 transition-all w-full text-center btn-pointer">
+                                    👍 Bin dabei!
+                                </button>
+                                <button type="button" id="btnNo"
+                                        class="py-2 px-3 text-xs font-bold rounded-xl border border-slate-700 bg-slate-900 hover:bg-slate-800 text-slate-300 transition-all w-full text-center btn-pointer">
+                                    👎 Kann nicht
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Essenswunsch (nur sichtbar bei Zusage) -->
+                        <div id="foodSection" class="hidden">
+                            <label class="block text-[11px] text-slate-300 font-semibold mb-1">Was isst du am liebsten?</label>
+                            <select id="foodPref" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-orange-500">
+                                <option value="Fleisch">🥩 Grillfleisch / Würstchen</option>
+                                <option value="Veggie">🧀 Vegetarisch (Käse, Gemüse)</option>
+                                <option value="Vegan">🥗 Vegan</option>
+                                <option value="Getränke">🥤 Nur Knabberzeug & Getränke</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="w-full py-2.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-lg shadow-orange-500/10 btn-pointer">
+                            Antwort abschicken
+                        </button>
+                    </form>
+
+                    <!-- Dynamische Statusmeldung -->
+                    <div id="statusNotification" class="hidden mt-3 p-3 text-xs rounded-xl text-center"></div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Admin Einkaufsliste & Gästeliste -->
+    <section class="w-full max-w-4xl mx-auto px-4 pb-12 grid gap-6 md:grid-cols-12">
+        
+        <!-- Live Einkaufsplaner (Für dich als Planer) -->
+        <div class="bg-custom-card p-5 md:col-span-5">
+            <h3 class="text-xs uppercase tracking-widest text-orange-400 font-bold mb-4">
+                📊 Live-Einkaufsliste (Für dich)
+            </h3>
+            <div class="space-y-3 text-xs">
+                <div class="flex justify-between items-center pb-2 border-b border-slate-800">
+                    <span class="text-slate-300">👥 Zusagen gesamt:</span>
+                    <span id="statTotal" class="font-bold text-white">0</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-400">🥩 Fleischfresser:</span>
+                    <span id="statFleisch" class="font-bold text-orange-400">0</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-400">🧀 Vegetarier:</span>
+                    <span id="statVeggie" class="font-bold text-amber-400">0</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-400">🥗 Veganer:</span>
+                    <span id="statVegan" class="font-bold text-green-400">0</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-400">🥤 Nur Trinken/Knabbern:</span>
+                    <span id="statEgal" class="font-bold text-slate-400">0</span>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-800 text-red-400">
+                    <span>❌ Absagen:</span>
+                    <span id="statNo" class="font-bold">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Live Gästeliste -->
+        <div class="bg-custom-card p-5 md:col-span-7">
+            <h3 class="text-xs uppercase tracking-widest text-slate-400 font-bold mb-4 flex items-center justify-between">
+                <span>📋 Wer kommt?</span>
+                <span id="guestCount" class="text-orange-400 font-black">Lade Liste...</span>
+            </h3>
+            <div id="guestList" class="flex flex-wrap gap-2 max-h-56 overflow-y-auto pr-1">
+                <!-- Wird automatisch per Firebase befüllt -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-6 border-t border-slate-900 text-[10px] text-slate-500">
+        <p>Erstellt für deinen 14. Geburtstag am 13. Juni 2026 • Dissen • Keine versteckten Kosten</p>
+    </footer>
+
+    <!-- Firebase Echtzeitdatenbank Integration -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, collection, addDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Firebase-Konfiguration
+        // ACHTUNG: Hier kannst du ganz einfach deine eigene Firebase-Verbindung eintragen (siehe Anleitung unten!)
+        const defaultFirebaseConfig = {
+            apiKey: "", 
+            authDomain: "geburtstags-einladung-14.firebaseapp.com",
+            projectId: "geburtstags-einladung-14",
+            storageBucket: "geburtstags-einladung-14.appspot.com",
+            messagingSenderId: "123456789",
+            appId: "1:123456789:web:123456"
+        };
+
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : defaultFirebaseConfig;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'geburtstag-14-dissen';
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        let currentUser = null;
+        let selectedStatus = '';
+
+        // UI-Elemente
+        const btnYes = document.getElementById("btnYes");
+        const btnNo = document.getElementById("btnNo");
+        const foodSection = document.getElementById("foodSection");
+        const rsvpForm = document.getElementById("rsvpForm");
+        const statusNotification = document.getElementById("statusNotification");
+        const submitBtn = document.getElementById("submitBtn");
+
+        // Event-Listener für Status-Knöpfe
+        btnYes.addEventListener('click', () => selectStatus('yes'));
+        btnNo.addEventListener('click', () => selectStatus('no'));
+
+        function selectStatus(status) {
+            selectedStatus = status;
+            if (status === 'yes') {
+                btnYes.className = "py-2 px-3 text-xs font-bold rounded-xl border border-orange-500 bg-orange-500/20 text-orange-400 transition-all w-full text-center btn-pointer";
+                btnNo.className = "py-2 px-3 text-xs font-bold rounded-xl border border-slate-700 bg-slate-900 text-slate-300 transition-all w-full text-center btn-pointer";
+                foodSection.classList.remove("hidden");
+            } else {
+                btnNo.className = "py-2 px-3 text-xs font-bold rounded-xl border border-red-500 bg-red-500/20 text-red-400 transition-all w-full text-center btn-pointer";
+                btnYes.className = "py-2 px-3 text-xs font-bold rounded-xl border border-slate-700 bg-slate-900 text-slate-300 transition-all w-full text-center btn-pointer";
+                foodSection.classList.add("hidden");
+            }
+        }
+
+        function showNotification(text, type) {
+            statusNotification.innerText = text;
+            statusNotification.className = "mt-3 p-3 text-xs rounded-xl text-center block";
+            if (type === 'success') {
+                statusNotification.classList.add("bg-emerald-950/50", "border", "border-emerald-500/40", "text-emerald-400");
+            } else if (type === 'error') {
+                statusNotification.classList.add("bg-red-950/50", "border", "border-red-500/40", "text-red-400");
+            } else {
+                statusNotification.classList.add("bg-slate-800", "border", "border-slate-700", "text-slate-300");
+            }
+        }
+
+        // Anonyme Anmeldung (Zuerst einloggen, dann abfragen!)
+        const initAuth = async () => {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (err) {
+                console.error("Datenbank-Fehler beim Verbinden:", err);
+            }
+        };
+
+        initAuth();
+
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                currentUser = user;
+                loadRSVPs();
+            }
+        });
+
+        // RSVPs in Echtzeit laden und Statistiken berechnen
+        function loadRSVPs() {
+            if (!currentUser) return;
+
+            const rsvpCollection = collection(db, 'artifacts', appId, 'public', 'data', 'rsvps');
+
+            onSnapshot(rsvpCollection, (snapshot) => {
+                const guestList = document.getElementById("guestList");
+                guestList.innerHTML = '';
+                
+                let stats = { yes: 0, no: 0, fleisch: 0, veggie: 0, vegan: 0, egal: 0 };
+                let guestDocs = [];
+                
+                snapshot.forEach((doc) => {
+                    guestDocs.push(doc.data());
+                });
+
+                // Nach Neuestem zuerst sortieren
+                guestDocs.sort((a, b) => b.timestamp - a.timestamp);
+
+                if (guestDocs.length === 0) {
+                    guestList.innerHTML = '<p class="text-xs text-slate-500 italic py-2">Noch keine Rückmeldungen. Sei der Erste!</p>';
+                    document.getElementById("guestCount").innerText = "0 Personen";
+                    updateStatsUI(stats);
+                    return;
+                }
+
+                guestDocs.forEach((data) => {
+                    const badge = document.createElement("span");
+                    
+                    if (data.status === 'yes') {
+                        stats.yes++;
+                        // Essens-Statistik zählen
+                        if (data.food === 'Fleisch') stats.fleisch++;
+                        else if (data.food === 'Veggie') stats.veggie++;
+                        else if (data.food === 'Vegan') stats.vegan++;
+                        else stats.egal++;
+
+                        badge.className = "px-3 py-1.5 bg-orange-500/10 border border-orange-500/30 text-xs rounded-lg text-orange-300 flex items-center gap-1";
+                        badge.innerHTML = `🎉 <b>${escapeHtml(data.name)}</b> (${data.food})`;
+                    } else {
+                        stats.no++;
+                        badge.className = "px-3 py-1.5 bg-slate-800/50 border border-slate-700/50 text-xs rounded-lg text-slate-400 line-through flex items-center gap-1";
+                        badge.innerHTML = `😢 <b>${escapeHtml(data.name)}</b>`;
+                    }
+                    guestList.appendChild(badge);
+                });
+
+                document.getElementById("guestCount").innerText = `${stats.yes} Zusage${stats.yes !== 1 ? 'n' : ''}`;
+                updateStatsUI(stats);
+            }, (error) => {
+                console.error("Fehler beim Abrufen der Liste:", error);
+                document.getElementById("guestCount").innerText = "Datenbank nicht verbunden";
+            });
+        }
+
+        // Statistiken im UI aktualisieren
+        function updateStatsUI(stats) {
+            document.getElementById("statTotal").innerText = stats.yes;
+            document.getElementById("statFleisch").innerText = stats.fleisch;
+            document.getElementById("statVeggie").innerText = stats.veggie;
+            document.getElementById("statVegan").innerText = stats.vegan;
+            document.getElementById("statEgal").innerText = stats.egal;
+            document.getElementById("statNo").innerText = stats.no;
+        }
+
+        function escapeHtml(text) {
+            return text
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        // Antwort an Firebase senden
+        rsvpForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const name = document.getElementById("guestName").value.trim();
+            const food = document.getElementById("foodPref").value;
+
+            if (!name) {
+                showNotification("Bitte trage deinen Namen ein!", "error");
+                return;
+            }
+            if (!selectedStatus) {
+                showNotification("Bitte wähle aus, ob du kommen kannst! (Zusagen / Absagen)", "error");
+                return;
+            }
+
+            if (!currentUser) {
+                showNotification("Bitte warte kurz, bis die Datenbank geladen hat...", "normal");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Antwort wird gesendet...";
+
+            try {
+                const rsvpCollection = collection(db, 'artifacts', appId, 'public', 'data', 'rsvps');
+                
+                await addDoc(rsvpCollection, {
+                    name: name,
+                    status: selectedStatus,
+                    food: selectedStatus === 'yes' ? food : 'nein',
+                    timestamp: Date.now()
+                });
+
+                rsvpForm.classList.add("hidden");
+                showNotification("✓ Perfekt! Deine Antwort wurde live übertragen.", "success");
+
+            } catch (err) {
+                console.error("Fehler beim Speichern:", err);
+                showNotification("Verbindungsfehler. Bitte versuche es erneut.", "error");
+                submitBtn.disabled = false;
+                submitBtn.innerText = "Antwort abschicken";
+            }
+        });
+    </script>
+
+    <!-- Countdown Zeitberechnung -->
+    <script>
+        const partyDate = new Date("Jun 13, 2026 16:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = partyDate - now;
+
+            if (distance < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+</body>
+</html>
+
+```
